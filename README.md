@@ -1,7 +1,8 @@
 # Miscellaneous LLM Stuff
 
 A small collection of things I've made that I think might be useful to other
-people.
+people. Note that some things may be inspired by or even based on other people's
+work. I do strongly believe in attribution and will list it when I can.
 
 ## A note on LLMs
 
